@@ -1,0 +1,12 @@
+3.Indexed allocation:
+●	 Brings all the pointers together in to one location called index block.
+●	 Each file has its own index block,which is an array of disk-block addresses.
+●	The ith entry in the index block points to theith block of the file. The directory contains the address of the index block. To find and read the ith block, we use the pointer in the
+Ith index-block entry.
+●	When the file is created, all pointers in the index block are set to nil. When the ith block is first written ,a block is obtained from the free-space manager and it’s address is put in the ith index-block entry.
+
+●	Indexed allocation supports direct access, without suffering from external
+●	Fragmentation ,because any free block on the disk can satisfy are quest for more space.
+●	 Disadvantages:
+●	Suffers from some of the same perform and problems as linked allocation
+●	Index blocks can be cached in memory;however,data blocks may be spread all over the disk volume.
